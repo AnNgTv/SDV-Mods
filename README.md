@@ -65,3 +65,7 @@ To package a mod for release:
 1. Rebuild the project in _Release_ mode using [Visual Studio](https://www.visualstudio.com/vs/community/) or [MonoDevelop](http://www.monodevelop.com/).
 2. Find the `bin/Release/<mod name> <version>.zip` file in the mod's project folder.
 3. Upload that file.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
